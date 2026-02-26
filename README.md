@@ -1,17 +1,18 @@
-Service Request Tracker – Automation Concept
+# Service Request Tracker – Workflow Concept
 
-A small workflow concept focused on organising service or support requests automatically.
+This project explores a simple automation concept for tracking service requests.
 
-Idea
-Instead of manually tracking requests in emails or messages, a workflow captures the request and stores it in a structured list.
+## Problem
+Requests often get lost in emails or messages.
 
-Possible process
-• Request submitted
-• Request recorded automatically
-• Notification sent
-• Status updated
+## Solution
+Use an automated workflow that:
+- captures incoming requests
+- stores them in a structured list
+- notifies the responsible person
+- allows status tracking
 
-Learning focus
-• Workflow structure
-• Automation logic
-• Process simplification
+## Learning Focus
+- Process analysis
+- Automation logic
+- Workflow structure
